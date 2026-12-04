@@ -2,13 +2,13 @@
 title: Privacy Policy
 ---
 
-**Last Updated:** January 1, 2026
+**Last Updated:** December 4, 2026
 
 ## 1. Introduction
 
-Thank you for using the applications and services provided by **MoonIris Studio** ("**we**," "**us**," or "**our**"). We are committed to protecting your personal information and your right to privacy.
+Thank you for using the applications and services provided by **MoonIris Tech** (operated by **Weihai Yuetong Information Technology Co., Ltd.**, "**we**," "**us**," or "**our**"). We are committed to protecting your personal information and your right to privacy.
 
-This Privacy Policy applies to **all mobile applications** developed by MoonIris Studio (including but not limited to **OneGoodMeal**), as well as our websites and related services (collectively, the "**Services**").
+This Privacy Policy applies to **all mobile applications** developed by MoonIris Tech (including but not limited to **OneGoodMeal** and **Echo Calendar**), as well as our websites and related services (collectively, the "**Services**").
 
 By using our Services, you agree to the collection and use of information in accordance with this policy.
 
@@ -19,7 +19,8 @@ The type of information we collect depends on how you interact with our Services
 ### A. Information You Provide to Us
 
 - **Feedback & Support:** If you contact us via email or support forms, we may collect your name, email address, and the content of your message to verify your identity and respond to your request.
-- **User Content:** Some Apps may allow you to create or upload content (e.g., notes, photos, recipes). This data is generally stored locally on your device or in your personal iCloud/Google Drive, and we do not have access to it unless you explicitly share it with us.
+- **User Content:** Some Apps may allow you to create or upload content (e.g., notes, schedules, photos, recipes). Depending on the App, this data is stored locally on your device, in your personal iCloud/Google Drive, or synced to our servers so you can back up and access your content across devices.
+- **Voice & AI Inputs:** Some Apps (such as **Echo Calendar**) allow you to speak or type natural-language requests to create or update schedules. The microphone is only activated when you actively trigger voice input, and we do not permanently store your raw voice recordings. When you use AI scheduling features, your voice audio, text inputs, and necessary existing schedule context are sent only to fulfill your request.
 
 ### B. Information Collected Automatically
 
@@ -33,7 +34,7 @@ When you use our Apps, certain information may be collected automatically by us 
 
 We use the collected information for the following purposes:
 
-- To provide and maintain our Services.
+- To provide and maintain our Services, including transcribing voice inputs and processing AI-assisted requests when you choose to use those features.
 - To improve our Apps and develop new features.
 - To fix technical issues and monitor App stability (e.g., Crashlytics).
 - To display non-personalized or personalized advertisements (if the App is ad-supported).
@@ -46,9 +47,14 @@ Key third-party services we may use across our Apps include:
 
 - **Analytics:** Google Firebase, Apple App Analytics.
 - **Advertising:** Google AdMob, AppLovin, Unity Ads.
-- **Infrastructure:** RevenueCat (for subscriptions), Supabase/AWS (if applicable for backend).
+- **Infrastructure:** RevenueCat (for subscriptions), Tencent Cloud / Supabase / AWS (if applicable for backend).
+- **Third-Party Speech & AI Services:** For Apps that offer voice and AI scheduling (such as **Echo Calendar**), we send your voice audio, text inputs, and necessary schedule context over encrypted connections to third-party speech and AI providers solely to transcribe speech and organize your schedule:
+  - **International / Non-Mainland China Users:** **AssemblyAI** (speech-to-text transcription) and **Vercel AI Gateway** (US-hosted AI models for schedule parsing and organization).
+  - **Mainland China Users:** **Alibaba Cloud** (speech-to-text) and **Tencent Cloud** AI services.
 
-We recommend reviewing the privacy policies of these third-party service providers.
+Before any voice or text data is sent to third-party speech or AI providers, we obtain your explicit in-app consent clearly stating what data is shared and which providers receive it. Your data is used strictly to fulfill your scheduling requests, is never sold or used for advertising, and is not used to train third-party AI models. You may decline at the initial prompt or withdraw/re-enable your consent at any time in **Settings > Privacy > AI Voice & Smart Scheduling**.
+
+All third-party service providers we engage—including third-party speech and AI providers—are obligated to provide the same or equal protection of user data as stated in this Privacy Policy and may not use your data for any other purpose. We recommend reviewing the privacy policies of these third-party service providers.
 
 ## 5. Data Retention and Security
 
@@ -68,6 +74,7 @@ Depending on your location (e.g., GDPR for EU users, CCPA for California users),
 - Access the personal data we hold about you.
 - Request the deletion of your personal data.
 - Opt-out of marketing communications.
+- Withdraw your consent for third-party AI data processing at any time in the App's privacy settings.
 
 To exercise these rights, please contact us at the email below.
 

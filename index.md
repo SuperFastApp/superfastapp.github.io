@@ -1,5 +1,5 @@
 ---
-title: MoonIris Studio
+title: MoonIris Tech
 ---
 
 - [Support](/support/)

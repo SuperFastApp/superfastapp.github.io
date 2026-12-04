@@ -2,13 +2,13 @@
 title: Terms of Service
 ---
 
-**Last Updated:** January 1, 2026
+**Last Updated:** December 4, 2026
 
 ## 1. Introduction
 
-Welcome! These Terms of Service ("Terms") govern your access to and use of the mobile applications, websites, and related services (collectively, the "**Services**" or "**Apps**") provided by **MoonIris Studio** ("**we**," "**us**," or "**our**").
+Welcome! These Terms of Service ("Terms") govern your access to and use of the mobile applications, websites, and related services (collectively, the "**Services**" or "**Apps**") provided by **MoonIris Tech** (operated by **Weihai Yuetong Information Technology Co., Ltd.**, "**we**," "**us**," or "**our**").
 
-By downloading, accessing, or using any of our Apps (including but not limited to **OneGoodMeal** and others), you agree to be bound by these Terms. If you do not agree to these Terms, please do not use our Services.
+By downloading, accessing, or using any of our Apps (including but not limited to **OneGoodMeal**, **Echo Calendar**, and others), you agree to be bound by these Terms. If you do not agree to these Terms, please do not use our Services.
 
 ## 2. License to Use
 
@@ -23,7 +23,7 @@ You agree not to:
 
 ## 3. Intellectual Property
 
-All rights, title, and interest in and to the Services (including software, design, text, graphics, and logos) are and will remain the exclusive property of **MoonIris Studio** and its licensors. Our trademarks and trade dress may not be used in connection with any product or service without our prior written consent.
+All rights, title, and interest in and to the Services (including software, design, text, graphics, and logos) are and will remain the exclusive property of **MoonIris Tech (Weihai Yuetong Information Technology Co., Ltd.)** and its licensors. Our trademarks and trade dress may not be used in connection with any product or service without our prior written consent.
 
 ## 4. User-Generated Content (If Applicable)
 
@@ -54,7 +54,7 @@ WE DISCLAIM ALL WARRANTIES, WHETHER EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES
 
 ## 8. Limitation of Liability
 
-TO THE FULLEST EXTENT PERMITTED BY LAW, **MOONIRIS STUDIO** SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS, DATA, OR USE, RESULTING FROM YOUR ACCESS TO OR USE OF THE SERVICES.
+TO THE FULLEST EXTENT PERMITTED BY LAW, **MOONIRIS TECH (WEIHAI YUETONG INFORMATION TECHNOLOGY CO., LTD.)** SHALL NOT BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES, INCLUDING LOSS OF PROFITS, DATA, OR USE, RESULTING FROM YOUR ACCESS TO OR USE OF THE SERVICES.
 
 ## 9. Changes to Terms
 
